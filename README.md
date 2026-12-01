@@ -120,4 +120,10 @@ TailscaleZHTray.exe --selftest
 
 ## 许可
 
-[MIT](LICENSE)
+[PolyForm Noncommercial 1.0.0](LICENSE)
+
+- 允许个人学习、研究、业余项目等**非商业用途**使用、修改和分发
+- **禁止任何商业用途**；商业使用需另行获得作者授权
+- 分发时需附带本许可文本和 `Required Notice` 版权声明
+
+> 说明：本项目 2026-12-01 之前的旧版本曾以 MIT 协议发布，旧版本仍按 MIT 授权；自本次起的新版本按上述协议授权。
